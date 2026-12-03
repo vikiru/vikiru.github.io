@@ -3,6 +3,8 @@ import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa6';
 
 import { Logo } from '@/components/ui/Logo';
 
+const copyrightYear = new Date().getUTCFullYear();
+
 export function Footer() {
   return (
     <footer className="mt-auto w-full border-t border-border bg-background">
@@ -59,7 +61,7 @@ export function Footer() {
         <div className="mt-4 pt-6">
           <div className="flex w-full flex-col items-start gap-4 md:flex-row lg:items-end lg:justify-end">
             <p className="body-base text-muted-foreground">
-              &copy; {new Date().getFullYear()} Visakan Kirubakaran. All rights reserved.
+              &copy; {copyrightYear} Visakan Kirubakaran. All rights reserved.
             </p>
           </div>
           <nav aria-label="Footer" className="my-4 flex w-full items-start justify-start lg:items-end lg:justify-end">
