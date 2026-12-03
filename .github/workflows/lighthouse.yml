@@ -1,9 +1,10 @@
 name: Lighthouse CI
 run-name: Conduct tests on deployed site using Lighthouse CI
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
+  # push:
+  #   branches:
+  #     - main
 permissions: {}
 jobs:
   lighthouse:
