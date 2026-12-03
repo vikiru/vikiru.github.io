@@ -8,13 +8,14 @@ pre-commit:
   jobs:
     - name: Format staged files with oxfmt
       glob: '*.{js,mjs,cjs,ts,jsx,tsx,json,css}'
-      run: 'pnpm exec oxfmt --write --no-error-on-unmatched-pattern {staged_files}'
+      run: 'pnpm format {staged_files}'
       stage_fixed: true
     - name: Lint staged files with oxlint
       glob: '*.{js,mjs,cjs,ts,jsx,tsx}'
-      run: 'pnpm exec oxlint --no-error-on-unmatched-pattern {staged_files}'
+      run: 'pnpm exec oxlint {staged_files}'
 
 pre-push:
+  parallel: false
   jobs:
-    - name: TypeScript verification
-      run: pnpm typecheck
+    - name: Type-aware lint and typecheck
+      run: pnpm lint:typecheck
