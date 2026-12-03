@@ -15,6 +15,7 @@ const pageRoutes = [
   '/projects/Paleodra',
   '/projects/Grocadex',
   '/projects/JobApp',
+  '/projects/Saleway',
   '/projects/Wordapp',
   '/projects/Kelbrum',
   '/projects/Parseum',
