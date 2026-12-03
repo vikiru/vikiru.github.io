@@ -1,6 +1,6 @@
 export const siteConfig = {
   site: {
-    title: 'Visakan Kirubakaran | Software Developer',
+    title: 'Software Developer | Visakan Kirubakaran',
     description:
       'Personal portfolio of Visakan Kirubakaran, a dedicated software developer specializing in web development, APIs, and high-quality software engineering.',
     url: 'https://vikiru.vercel.app',

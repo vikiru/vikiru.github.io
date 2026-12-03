@@ -9,7 +9,7 @@ const {
 } = siteConfig;
 
 const metadata = {
-  title: 'Visakan Kirubakaran | Sitemap',
+  title: 'Sitemap | Visakan Kirubakaran',
   description: 'Explore a comprehensive list of all pages on this portfolio website.',
   url: '/sitemap',
 };

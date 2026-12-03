@@ -9,6 +9,8 @@ const projectData: ProjectData = {
     {
       slug: 'JobApp',
       name: 'JobApp',
+      seoDescription:
+        'JobApp is a job application tracker with analytics, AI-assisted job data extraction, and resume-to-job analysis.',
       description:
         'An AI-powered job application tracker for managing and viewing key application statistics, manual/AI-assisted extraction of key data from job descriptions, and AI resume vs. job description analysis.',
       startDate: 'Aug 2026',
@@ -55,6 +57,7 @@ const projectData: ProjectData = {
     {
       slug: 'Saleway',
       name: 'Saleway',
+      seoDescription: 'Saleway is a six-service e-commerce platform built with TypeScript, Python, and Java.',
       description:
         'A full-stack e-commerce platform built with a polyglot microservices architecture across TypeScript, Python, and Java.',
       startDate: 'Oct 2024',
@@ -105,6 +108,8 @@ const projectData: ProjectData = {
     {
       slug: 'wordapp',
       name: 'Wordapp',
+      seoDescription:
+        'Wordapp is a word-of-the-day app with a curated vocabulary pipeline, Gemini-generated entries, and searchable archives.',
       description:
         'An AI-powered word of the day app, leveraging various filtering conditions to create a curated collection of words from an initial 236k words and using Gemini AI to generate word metadata every midnight.',
       startDate: 'Aug 2026',
@@ -142,6 +147,7 @@ const projectData: ProjectData = {
     {
       slug: 'Noterra',
       name: 'Noterra',
+      seoDescription: 'Noterra is an AI learning tool that generates notes and flashcards from prompts using Gemini.',
       description:
         'AI-powered learning tool to generate comprehensive notes and flashcards from given user prompts, powered by Gemini AI.',
       startDate: 'Apr 2025',
@@ -179,6 +185,7 @@ const projectData: ProjectData = {
     {
       slug: 'Paleodra',
       name: 'Paleodra',
+      seoDescription: 'Paleodra is a dinosaur discovery app with species tracking, search, and an Express REST API.',
       description:
         'A dinosaur discovery web application that allows users to explore, learn about, and track dinosaur species.',
       startDate: 'Apr 2025',
@@ -212,6 +219,7 @@ const projectData: ProjectData = {
     {
       slug: 'Grocadex',
       name: 'Grocadex',
+      seoDescription: 'Grocadex is a mobile app for tracking grocery expenses and expiry dates.',
       description:
         'A React Native mobile app designed to help users track their grocery expenses and monitor expiry dates.',
       startDate: 'Jul 2024',
@@ -249,6 +257,8 @@ const projectData: ProjectData = {
     {
       slug: 'Kelbrum',
       name: 'Kelbrum',
+      seoDescription:
+        'Kelbrum is a multi-stage, content-based recommendation web app that suggests anime to users based on similarity.',
       description:
         'A content-based anime recommendation system that combines structured metadata, semantic embeddings, taxonomy alignment, and relationship-aware processing to generate similarity-based recommendations.',
       startDate: 'Feb 2024',
@@ -287,6 +297,7 @@ const projectData: ProjectData = {
     {
       slug: 'Parseum',
       name: 'Parseum',
+      seoDescription: 'Parseum is a Markdown editor and HTML parser built with React and a custom Peggy.js grammar.',
       description: 'A markdown to HTML parser and editor built using Peggy.js, React, TailwindCSS and DaisyUI.',
       startDate: 'Feb 2024',
       endDate: 'Mar 2024',
@@ -310,6 +321,7 @@ const projectData: ProjectData = {
     {
       slug: 'RESTasaurus',
       name: 'RESTasaurus',
+      seoDescription: 'RESTasaurus is an Express and MongoDB REST API providing data on nearly 1,200 dinosaurs.',
       description:
         'A dinosaur REST API built using Express, MongoDB and Mongoose with comprehensive data for almost 1200 dinosaurs.',
       startDate: 'Jan 2024',
@@ -335,6 +347,7 @@ const projectData: ProjectData = {
     {
       slug: 'Urvo',
       name: 'Urvo',
+      seoDescription: 'Urvo is a Discord bot with over 65 commands, external API integrations, and an economy system.',
       description:
         'A multi-purpose Discord bot with over 65 commands across 8 categories, aiming to enhance user experience and interactivity.',
       startDate: 'June 2021',
@@ -357,6 +370,8 @@ const projectData: ProjectData = {
     {
       slug: 'CodeSmell',
       name: 'CodeSmell',
+      seoDescription:
+        'CodeSmell is a static analysis tool that detects and visualizes code smells in object-oriented languages, primarily Java.',
       description: 'A tool for detection and visualization of code smells for object-oriented languages.',
       startDate: 'Sept 2022',
       endDate: 'Apr 2023',
@@ -381,6 +396,8 @@ const projectData: ProjectData = {
     {
       slug: 'Portfolio',
       name: 'Portfolio Website',
+      seoDescription:
+        'This portfolio website showcases Visakan Kirubakaran’s software projects, skills, and education.',
       description: 'A personal portfolio website showcasing my skills and projects.',
       startDate: 'Nov 2023',
       endDate: 'Mar 2025',
@@ -403,6 +420,8 @@ const projectData: ProjectData = {
     {
       slug: 'discrete-sim',
       name: 'discrete-sim',
+      seoDescription:
+        'discrete-sim is a Python simulation that models a manufacturing facility and compares operating policies using statistical analysis.',
       description:
         'A simulation of a manufacturing facility, with the intent of optimizing product production through statistical analysis and simulation modeling.',
       startDate: 'Jan 2022',
@@ -424,6 +443,8 @@ const projectData: ProjectData = {
     {
       slug: 'Mini-SurveyMonkey',
       name: 'Mini-SurveyMonkey',
+      seoDescription:
+        'Mini-SurveyMonkey is a Spring Boot application for creating surveys, viewing results, and exporting them as PDFs.',
       description:
         'A SurveyMonkey clone built as a Spring Boot CRUD Web Application, enabling survey creation, modification, and PDF export of results.',
       startDate: 'Mar 2022',
@@ -447,6 +468,8 @@ const projectData: ProjectData = {
     {
       slug: 'Elevator-Simulator',
       name: 'Elevator Simulator',
+      seoDescription:
+        'Elevator Simulator is a Java simulation that models passenger transport, multiple elevators, and injected operational errors.',
       description:
         'A simulation of an elevator transporting passengers among floors, with the capability to introduce and handle errors that may arise during operation. ',
       startDate: 'Jan 2021',
@@ -469,6 +492,8 @@ const projectData: ProjectData = {
     {
       slug: 'digitalRisk',
       name: 'Digital Risk',
+      seoDescription:
+        'Digital Risk is a Java Swing recreation of Risk: Global Domination built using the MVC design pattern.',
       description:
         'Digital Risk is a re-creation of the board game Risk: Global Domination using Java Swing and following the MVC design pattern.',
       startDate: 'Oct 2020',

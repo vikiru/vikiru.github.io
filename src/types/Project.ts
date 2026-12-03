@@ -2,6 +2,7 @@ export type Project = {
   slug: string;
   name: string;
   description: string;
+  seoDescription: string;
   startDate: string;
   endDate: string;
   technologiesUsed: string[];

@@ -5,8 +5,11 @@ import { siteConfig } from '@/config/site';
 import { homeGraphSchema } from '@/lib/seo/homeSchema';
 
 const {
-  site: { title: siteTitle, description: siteDescription, url: siteUrl },
+  site: { title: siteTitle, url: siteUrl },
 } = siteConfig;
+
+const description =
+  'Personal portfolio of Visakan Kirubakaran, a software developer with a passion for software and web development, based in Ottawa, ON.';
 
 export const Route = createFileRoute('/')({
   head: () => ({
@@ -14,12 +17,11 @@ export const Route = createFileRoute('/')({
       { title: siteTitle },
       {
         name: 'description',
-        content:
-          'Personal portfolio of Visakan Kirubakaran, a software developer with a passion for software and web development, based in Ottawa, ON.',
+        content: description,
       },
       { property: 'og:type', content: 'website' },
       { property: 'og:title', content: siteTitle },
-      { property: 'og:description', content: siteDescription },
+      { property: 'og:description', content: description },
       { property: 'og:url', content: `${siteUrl}/` },
       { property: 'og:image', content: `${siteUrl}/og-image.png` },
       { property: 'og:image:width', content: '1200' },
@@ -27,7 +29,7 @@ export const Route = createFileRoute('/')({
       { property: 'og:image:type', content: 'image/png' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: siteTitle },
-      { name: 'twitter:description', content: siteDescription },
+      { name: 'twitter:description', content: description },
       { name: 'twitter:image', content: `${siteUrl}/og-image.png` },
     ],
     links: [{ rel: 'canonical', href: `${siteUrl}/` }],

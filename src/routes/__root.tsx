@@ -15,7 +15,7 @@ import indexCss from '../index.css?url';
 
 const metadata = {
   name: 'Visakan Kirubakaran',
-  title: 'Visakan Kirubakaran | Portfolio',
+  title: 'Portfolio | Visakan Kirubakaran',
   description:
     'Personal portfolio of Visakan Kirubakaran, a software developer with a passion for software and web development, based in Ottawa, ON.',
 };

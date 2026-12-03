@@ -27,8 +27,8 @@ export const Route = createFileRoute('/projects/$slug')({
     const projectGraphSchema = loaderData?.projectGraphSchema;
     if (!project) return {};
 
-    const description = `Learn about ${project.name}, a brief overview, technologies used, a demo and my personal accomplishments.`;
-    const title = `Visakan Kirubakaran | ${project.name}`;
+    const description = project.seoDescription;
+    const title = `${project.name} | Visakan Kirubakaran`;
     const canonical = `${siteUrl}/projects/${project.slug}`;
 
     return {

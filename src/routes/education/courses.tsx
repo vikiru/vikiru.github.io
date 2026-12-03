@@ -9,7 +9,7 @@ const {
 } = siteConfig;
 
 const metadata = {
-  title: 'Visakan Kirubakaran | Courses',
+  title: 'Courses | Visakan Kirubakaran',
   description: 'Explore the university courses I took during my degree at Carleton University.',
   url: '/education/courses',
 };
